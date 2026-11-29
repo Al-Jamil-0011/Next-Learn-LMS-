@@ -5093,8 +5093,22 @@ html[lang="bn"] .cd-hero h1 {
 
 @media (max-width:640px) {
 
-  .hdr .tb-logo-words {
-    display: none
+  .hdr .tb-logo {
+    gap: 8px
+  }
+
+  .hdr .logo .tb-logo-svg {
+    width: 34px;
+    height: 34px
+  }
+
+  .hdr .tb-logo-name {
+    font-size: 1rem
+  }
+
+  .hdr .tb-logo-sub {
+    font-size: .5rem;
+    letter-spacing: .2em
   }
 
   .topbar .hide-s,
